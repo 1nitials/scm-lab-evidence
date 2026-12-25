@@ -18,5 +18,5 @@
 
 | Affected files | |
 
-| Verification | |
+| Verification (how each acceptance criterion was checked) | |
 
